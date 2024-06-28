@@ -1,5 +1,5 @@
 ### Installation Premise
-This repository has been tested on [ROS2 Humble] and with Webots 2023b. It is recommended to use the same versions to avoid any issues.
+This repository has been tested on ROS2 Humble and with Webots 2023b. It is recommended to use the same versions to avoid any issues.
 
 These instructions assume that you have already installed ROS2 Humble on your machine. If not, please follow the recommended ubuntu installation tutorial.
 
