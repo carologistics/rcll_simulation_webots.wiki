@@ -2,7 +2,7 @@ First, the steps to run the simulation with a single robot are outlined.
 ### Spawning simulation with one instance of robot
 
 ```bash
-ros2 launch robotino_simulation robotino_simulation.launch.py namespace:=robotinobase1 launch_rviz:=true use_sim_time:=true
+ros2 launch robotino_simulation robotino_simulation.launch.py namespace:=robotinobase1 launch_rviz:=false use_sim_time:=true
 ```
 
 - namespace: It's a launch configuration used to spawn the corresponding robotinobase(1/2/3), its controllers, and node parameters
