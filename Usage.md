@@ -47,7 +47,7 @@ ros2 run nav2_map_server map_saver_cli -f <path-where-to-store-file>
 For autonomous navigation, first launch the single instance of robotinobase in simulation as described above, then launch the Nav2 stack by running the following command in the root of your workspace:
 
 ```bash
-ros2 launch robotino_navigation robotino_bringup.launch.py namespace:=robotinobase1 use_sim_time:=true launch_nav2rviz:=true map:=map_webots.yaml
+ros2 launch robotino_navigation robotino_bringup.launch.py namespace:=robotinobase1 use_sim_time:=true launch_nav2rviz:=true map:=map_sf_sim.yaml
 ```
 
 - namespace: It's a launch configuration used to spawn the map server, amcl, nav2_stack, collision monitor, and Rviz2 with predefined configs for corresponding robotinobase(1/2/3)
