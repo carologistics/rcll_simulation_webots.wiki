@@ -17,6 +17,9 @@ cd ~/ros2/robotino_sim_ws/src
 git clone https://github.com/carologistics/rcll_simulation_webots.git
 vcs import --recursive . < rcll_simulation_webots/dependencies.repos
 touch ros2-robotino/rto_node/AMENT_IGNORE
+cd  ~/ros2/robotino_sim_ws/src/rcll_simulation_webots
+git fetch
+git checkout sborse/odom_fix
 ```
 Install the binary dependencies by running the following command in the root of your workspace:
 
@@ -42,3 +45,5 @@ cd ~/ros2/robotino_sim_ws/
 colcon build --symlink-install
 source install/setup.bash
 ```
+
+
