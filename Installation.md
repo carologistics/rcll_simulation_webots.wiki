@@ -27,7 +27,7 @@ rosdep update
 
 sudo apt update
 
-rosdep install --from-paths src/rcll_simulation_webots --ignore-src -r -y --rosdistro humble
+rosdep install --from-paths src/rcll_simulation_webots --ignore-src -r -y --rosdistro jazzy
 ```
 
 
@@ -37,7 +37,7 @@ If all dependencies are already installed, you should see the message "All requi
 To build the workspace, run the following commands:
 
 ```bash
-source /opt/ros/humble/setup.bash
+source /opt/ros/jazzy/setup.bash
 cd ~/ros2/robotino_sim_ws/
 colcon build --symlink-install
 source install/setup.bash
