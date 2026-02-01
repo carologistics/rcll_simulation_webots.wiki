@@ -4,6 +4,11 @@ This repository has been tested on ROS2 Jazzy and with Webots 2023b. It is recom
 These instructions assume that you have already installed ROS2 Jazzy on your machine. If not, please follow the recommended ubuntu installation tutorial.
 
 Create a ROS2 workspace. Once you have created the workspace, clone this repository in the source folder of your workspace.
+### Nav2 Installation
+```
+sudo apt install ros-<ros2-distro>-navigation2
+sudo apt install ros-<ros2-distro>-nav2-bringup
+```
 
 
 ### Workspace Setup:
